@@ -11,7 +11,7 @@ except ImportError:
 home_bp = Blueprint("home", __name__)
 
 
-@home_bp.route("/")
+@home_bp.route("/home")
 def index():
   # Contadores seguros en caso de que las tablas no estén creadas aún
   total_libros = Libro.query.count() if Libro else 0
